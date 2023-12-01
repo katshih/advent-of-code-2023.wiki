@@ -70,3 +70,7 @@ Each line of input has at least one numeral _or_ written-out number. There are n
           last_digit = e
           If first_digit is None, first_digit = e
         line = c
+
+# Notes
+
+In part 2, we don't want to maintain the whole line when checking for string matches, or it will keep returning True. However, the numbers can overlap (e.g., "oneight"), so we need to retain as much of the previous line as can possibly contribute to the overlap. In this case, it's only one character, which is why we reset the 'line' variable to equal the last character.
