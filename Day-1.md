@@ -43,7 +43,7 @@ have values 12, 29, and 81 for a total of 122. 'Zero', however, is invalid.
 
 ## Approach
 **Assume:**  
-Each line of input has at least one numeral _or_ written-out number.
+Each line of input has at least one numeral _or_ written-out number. There are no upper-case characters.
 
 **Initialize:**  
 
