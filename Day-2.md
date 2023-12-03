@@ -47,7 +47,7 @@ This time, for each game, we want to find the minimum number of each color cube 
     Game 3: 2 red, 12 blue, 3 green
     Game 4: 20 green; 3 blue, 3 red, 3 green
 
-we have Game 1 - (12 red, 3 green, 9 blue) = 12*3*9 = 324; Game 2 = 360; Game 3 = 72; Game 4 = 180; so the answer is 936.
+we have Game 1 - (12 red, 3 green, 9 blue) = 12 * 3 * 9 = 324; Game 2 = 360; Game 3 = 72; Game 4 = 180; so the answer is 936.
 
 ## Approach
 **Assume:**
